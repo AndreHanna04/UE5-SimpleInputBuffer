@@ -68,6 +68,7 @@ void AInputBufferController::AddActionToBuffer(UInputAction* InAction)
 	
 }
 
+// This buffer evaluates the oldest input with highest priority. Can be switched to a fixed size buffer if you want to do latest input as highest priority
 void AInputBufferController::ExecuteBufferedAction()
 {
 	
