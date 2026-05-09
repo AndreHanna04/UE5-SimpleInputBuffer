@@ -1,26 +1,18 @@
-// Fill out your copyright notice in the Description page of Project Settings.
-
+// Copyright 2026 Andre Hanna. All Rights Reserved.
 
 #include "ActionAndFunction.h"
 
-
-
+bool UActionAndFunction::CanExecute_Implementation()
+{
+	return true;
+}
 
 void UActionAndFunction::OnBuffered_Implementation()
 {
-	//Any process needed when the action is buffered.
-}
-
-
-bool UActionAndFunction::CanExecute_Implementation()
-{
-	//The requirements needed for an action to actually trigger
-	return true;
 }
 
 void UActionAndFunction::Execute_Implementation()
 {
-	// The logic that an actual function should execute
 	AnyButtonPressed();
 }
 
